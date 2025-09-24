@@ -1,0 +1,28 @@
+body{
+    background-color: lightskyblue;
+    color:bisque;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-size: cover;
+}
+.main{
+    width: 25%;
+    margin-left: 37.5%;
+    margin-top: 400px;
+    padding: 10px;
+    text-align: center;
+    font-size: 2rem;
+    border-color: black;
+    font-style: 'Times New Roman';
+    padding: 0%;
+    text-shadow: 2px 2px 4px black;
+    padding-bottom: 1px;
+    padding-top: 1px;
+    height: 120px;
+}
+.text{
+    font-size: 1.2em;
+    color: beige;
+    text-align:center;
+    text-shadow: 2px 2px 4px black;
+}
+
